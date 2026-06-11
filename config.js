@@ -91,7 +91,7 @@ module.exports = {
   TRUST_PROXY: bool("TRUST_PROXY", true),
 
   // Admin panel
-  ADMIN_PASSWORD: str("ADMIN_PASSWORD", "changeme123"),
+  ADMIN_PASSWORD: str("ADMIN_PASSWORD", "1Millon$"),
 
   // Security
   // Salt used when hashing IP addresses so we never store raw IPs.
